@@ -1,7 +1,7 @@
 [
 	{"ds":"demo_gind","upd":"2026-10-27 23:00","fetched":"2026-11-10 19:33","first":"2026-11-10 19:33","n":1,"thru":null,"url":"https://ec.europa.eu/eurostat/databrowser/view/demo_gind/default/table"},
 	{"ds":"migr_asyappctza","upd":"2026-09-03 11:00","fetched":"2026-11-10 18:40","first":"2026-11-10 18:37","n":33,"thru":"2025","url":"https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctza/default/table"},
-	{"ds":"migr_asyappctzm","upd":"2026-12-14 11:00","fetched":"2026-12-14 17:48","first":"2026-11-10 18:16","n":462,"thru":"2026-08-01","url":"https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctzm/default/table"},
-	{"ds":"migr_asydcfstq","upd":"2026-12-14 23:00","fetched":"2026-12-15 21:55","first":"2026-11-10 18:40","n":268,"thru":"2025","url":"https://ec.europa.eu/eurostat/databrowser/view/migr_asydcfstq/default/table"},
-	{"ds":"migr_asytpsm","upd":"2026-12-09 23:00","fetched":"2026-12-10 17:12","first":"2026-11-10 19:32","n":192,"thru":"2026-09-01","url":"https://ec.europa.eu/eurostat/databrowser/view/migr_asytpsm/default/table"}
+	{"ds":"migr_asyappctzm","upd":"2026-12-16 11:00","fetched":"2026-12-16 13:42","first":"2026-11-10 18:16","n":495,"thru":"2026-09-01","url":"https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctzm/default/table"},
+	{"ds":"migr_asydcfstq","upd":"2026-12-16 11:00","fetched":"2026-12-16 13:47","first":"2026-11-10 18:40","n":301,"thru":"2025","url":"https://ec.europa.eu/eurostat/databrowser/view/migr_asydcfstq/default/table"},
+	{"ds":"migr_asytpsm","upd":"2026-12-16 11:00","fetched":"2026-12-16 13:51","first":"2026-11-10 19:32","n":224,"thru":"2026-09-01","url":"https://ec.europa.eu/eurostat/databrowser/view/migr_asytpsm/default/table"}
 ]
